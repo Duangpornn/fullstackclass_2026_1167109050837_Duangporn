@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <!-- External CSS  -->
+    <link rel="stylesheet" href="02_styles.css">
+    <!-- Internal CSS  -->
+    <style>
+        h1{
+            color: rgb(255, 0, 140);
+        }
+        #heading1{
+            color: rgb(0, 255, 140);
+        }
+        .my-class{
+            color: rgb(0, 0, 255);
+        }
+        /* Attribute Selector */
+        input[type="text"]{
+            border: 2px solid rgb(255, 0, 140);
+            padding: 5px;
+        }
+        /* Multiple Selectors */
+        span, p{
+            font-size: 40px;
+        }
+        /* Descendant Selector */
+        div h1{
+            color: rgb(255, 251, 0);
+        }
+        div {
+            background-color: rgb(8, 0, 255) !important;
+            border: 10px solid rgb(26, 255, 0);
+            border-bottom: 20px solid rgb(0, 255, 255);
+            border-radius: 20px;
+            border-top: 20px solid rgb(144, 0, 255);
+            width: 50%;
+            height: 200%;
+            font-weight: bold;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        
+       /* Positioning */
+       #my-outerdiv{
+            position: relative;
+            top: 50px;
+            left: 50px;
+        }
+        #my-innerdiv{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+        #staticdiv{
+            position: static !important;
+            top: 50PX;
+            LEFT: 100PX;
+        }
+
+    </style>
+</head>
+<body>
+    <div style="background-color: red; width: 400px; height: 400px;">
+        <div style="background-color: rgb(162, 255, 0); width: 100px; height: 100px; padding: 20px; margin: 20px;"
+          id="my-outerdiv">
+          <div style="background-color: rgb(0, 255, 255); width: 50px; height: 50px; padding: 10px; margin: 10px;"
+            id="my-innerdiv">
+            Hello World
+          </div>
+        </div>
+        <div id="staticdiv" style="background-color: rgb(255, 0, 140); width: 100px; height: 100px; padding: 20px; margin: 20px;">
+          Static Div
+        </div>
+    </div>
+    <span>Welcome to my page</span>
+    <p>This is paragraph</p>
+    <!-- Inline Style -->
+    <!-- <h1 style="color: rgb(255, 0, 140);">Welcome to My Web Page</h1> -->
+    <h1>Welcome to My Web Page</h1>
+    <h1>Welcome to My Web Page</h1>
+    <h1>Welcome to My Web Page</h1>
+    <h1>Welcome to My Web Page</h1>
+    <p>This is a simple paragraph on my web page.</p>
+
+    <!-- Id Reference -->
+    <h1 id="heading1">This is a heading with an ID.</h1>
+    <h1 class="my-class">class Reference.</h1>
+    <h1 class="my-class" id="heading1">class Reference.</h1>
+
+    <input type="text" placeholder="Enter your name">
+    <br/>
+    <input type="number" placeholder="Enter your age">
+    <br/>
+    <br/>
+    <br/>
+    <div>
+        <h1>Welcome to My Web Page</h1>
+    </div>
+</body>
+</html>
